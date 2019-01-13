@@ -1,3 +1,6 @@
-This wiki contains information about the on-going development of ASP.NET Core.
+This wiki contains information about our on-going Cooking Curator Project.
 
-If you are looking for general .NET Core documentation then you should visit https://docs.microsoft.com/dotnet
+If you want to contribute to our project please read 
+
+*  How to Contribute
+
